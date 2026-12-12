@@ -10,7 +10,7 @@
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
-    "livekit-server-sdk": "^2.9.6",
+    "livekit-server-sdk": "^1.2.0",
     "nanoid": "^4.0.2"
   }
 }
