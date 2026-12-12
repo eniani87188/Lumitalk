@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');*{box-sizing:border-box}body{margin:0;background:#090711;color:#f6f0ff;font-family:'DM Sans',sans-serif}.shell{display:flex;min-height:100vh;background:radial-gradient(ellipse at 80% 0,#2a1640 0,transparent 40%),#090711}aside{width:260px;padding:32px 22px;background:#100c19;border-right:1px solid #30223e}aside h2{font:700 25px 'Space Grotesk';margin:12px 0 2px}aside p,small{color:#a98cc9;letter-spacing:1px;font-size:10px}aside label,form label{display:block;color:#b8a9c9;font-size:12px;margin:30px 0 8px}input{width:100%;padding:12px;border-radius:9px;border:1px solid #443052;background:#171020;color:white;outline:none}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(140deg,#c084fc,#6d28d9);display:grid;place-items:center}.muted{color:#897b99;font-size:11px;margin-top:28px}.roomlink{display:block;width:100%;text-align:left;padding:10px;background:none;border:0;color:#cbb9df;cursor:pointer}main{flex:1;max-width:1400px;padding:44px 52px;margin:auto}.top h1{font:700 34px 'Space Grotesk';margin:8px 0}.top h1 span{color:#c084fc}.top p,.hero p{color:#a99ab8;font-size:13px}.hero{margin-top:28px;padding:34px 40px;min-height:260px;border:1px solid #57366d;border-radius:20px;background:linear-gradient(110deg,#28163a,#170e25 70%,#3b1b54);display:flex;justify-content:space-between;align-items:center}.hero h2{font:700 38px/1.12 'Space Grotesk';margin:15px 0}.hero em{color:#d0a6ff;font-style:normal}.hero p{max-width:400px;line-height:1.7}.hero b{font-size:10px;color:#cdaaff;letter-spacing:1px}.orb{width:180px;height:180px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#b56cff,#6324a3);box-shadow:0 0 70px #9d4edd88;margin-right:80px}.grid{display:grid;grid-template-columns:1fr 1.3fr;gap:18px;margin-top:20px}.panel{background:#120e1b;border:1px solid #30233e;border-radius:15px;padding:22px}.panel h3{display:flex;gap:10px;align-items:center;font:600 17px 'Space Grotesk';margin:0 0 20px}.panel form{display:grid;gap:10px}.panel form label{margin:5px 0}.check{display:flex!important;align-items:center;gap:8px}.check input{width:auto;accent-color:#a855f7}.primary,.room button{background:linear-gradient(100deg,#a855f7,#7134b8);border:0;color:white;border-radius:9px;padding:11px 16px;cursor:pointer}.room{display:flex;align-items:center;gap:12px;padding:11px;background:#1b1425;border-radius:10px;margin:8px 0}.room div{flex:1;display:grid;gap:4px}.room small{letter-spacing:0;color:#9686a8}.room button{padding:8px 13px}.features{display:flex;gap:24px;margin:20px 5px;color:#c7b3dc;font-size:12px}.features span{display:flex;align-items:center;gap:7px}footer{color:#766a82;font-size:10px;margin:30px 4px}.error{background:#401c32;border:1px solid #824267;padding:12px;border-radius:9px;margin-top:15px;font-size:12px}.call{height:100vh;padding:18px}.call header{height:48px;display:flex;justify-content:space-between}.call button{background:#a93655;color:white;border:0;border-radius:8px;padding:8px 15px}.call>div{height:calc(100% - 50px)}@media(max-width:1100px){main{padding:30px}.orb{margin-right:10px}}
+/* BIKIN KAYA DISCORD - TILE KECIL */
+.lk-video-conference {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+  justify-content: flex-start !important;
+  align-content: flex-start !important;
+  padding: 16px !important;
+  background: #1e1f22 !important;
+}
+
+.lk-participant-tile {
+  width: 280px !important;
+  height: 180px !important;
+  flex: none !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+}
+
+.lk-participant-tile .lk-participant-placeholder {
+  font-size: 40px !important;
+}
+/* Biar video berdua deketan + gede */
+.lk-video-conference {
+  max-width: 600px !important;
+  margin: 0 auto !important;
+}
+.lk-grid-layout {
+  gap: 0px !important;
+  justify-content: center !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+}
+.lk-participant-tile {
+  border-radius: 15px !important;
+  overflow: hidden !important;
+}
